@@ -90,7 +90,7 @@ export default function Footer() {
               HK<span className="text-brand">&gt;</span>
             </Link>
             <p className="text-sm text-zinc-300">
-              &copy; {new Date().getFullYear()} Hajra Khattak. All rights reserved.
+              &copy; 2026 Hajra Khattak. All rights reserved.
             </p>
           </div>
 
