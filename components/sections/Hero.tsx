@@ -8,11 +8,11 @@ import { FiArrowRight, FiDownload, FiMail } from "react-icons/fi";
 import { FaGithub, FaLinkedinIn, FaXTwitter, FaYoutube } from "react-icons/fa6";
 
 const socials = [
-  { icon: FaGithub, href: "https://github.com/yourusername", label: "GitHub" },
-  { icon: FaLinkedinIn, href: "https://linkedin.com/in/yourusername", label: "LinkedIn" },
-  { icon: FaXTwitter, href: "https://x.com/yourusername", label: "X" },
-  { icon: FaYoutube, href: "https://youtube.com/@yourusername", label: "YouTube" },
-  { icon: FiMail, href: "mailto:you@example.com", label: "Email" },
+  { icon: FaGithub, href: "https://github.com/Hajra-Khattak", label: "GitHub" },
+  { icon: FaLinkedinIn, href: "https://www.linkedin.com/in/hajrakhattak/", label: "LinkedIn" },
+  // { icon: FaXTwitter, href: "https://x.com/yourusername", label: "X" },
+  // { icon: FaYoutube, href: "https://youtube.com/@yourusername", label: "YouTube" },
+  { icon: FiMail, href: "mailto:hajrakhattak@gmail.com", label: "Email" },
 ];
 
 const container: Variants = {

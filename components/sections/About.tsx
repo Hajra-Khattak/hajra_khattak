@@ -157,7 +157,7 @@ export default function About() {
 
           <motion.a
             variants={fadeUp}
-            href="/about"
+            href="#about"
             whileHover={{ scale: 1.05, y: -3 }}
             whileTap={{ scale: 0.97 }}
             className="mt-7 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-brand-light to-brand px-7 py-3.5 text-sm font-bold text-black shadow-[0_10px_35px_-8px_rgba(46,230,127,0.8)]"

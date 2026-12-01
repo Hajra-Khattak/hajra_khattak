@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
 export const siteMetadata: Metadata = {
-  title: "Your Name | Portfolio",
-  description: "Portfolio of Your Name, [your field].",
+  title: "Hajra Khattak | Portfolio",
+  description: "Portfolio of Hajra Khattak, MERN Stack Developer.",
 };

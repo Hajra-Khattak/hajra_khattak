@@ -134,7 +134,7 @@ export default function TechStack() {
 
           <motion.a
             variants={fadeUp}
-            href="/skills"
+            href="#skills"
             whileHover={{ scale: 1.05, y: -3 }}
             whileTap={{ scale: 0.97 }}
             className="mt-6 inline-flex items-center gap-2 rounded-full border border-brand/50 bg-brand/5 px-6 py-3 text-sm font-semibold backdrop-blur hover:bg-brand/15"

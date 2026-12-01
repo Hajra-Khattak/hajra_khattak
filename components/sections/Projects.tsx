@@ -25,7 +25,7 @@ const projects: Project[] = [
     title: "Click & Bite",
     image: "/images/projects/click-and-bite.webp",
     tags: ["Laravel", "PHP"],
-    liveUrl: "https://your-click-and-bite.com",
+    liveUrl: "https://github.com/Hajra-Khattak/clickandbite",
   },
   {
     title: "Task Flow AI",
@@ -49,13 +49,13 @@ const projects: Project[] = [
     title: "WordPress Websites",
     image: "/images/projects/cremencing.webp",
     tags: ["WordPress", "Elementor"],
-    liveUrl: "https://your-wordpress-site.com",
+    liveUrl: "https://cremencing.com/",
   },
   {
     title: "Shopify Store",
     image: "/images/projects/monicaluve.webp",
     tags: ["Shopify", "Customization"],
-    liveUrl: "https://your-store.myshopify.com",
+    liveUrl: "#",
   },
 ];
 
@@ -188,7 +188,7 @@ export default function Projects() {
 
           <motion.a
             variants={fadeUp}
-            href="/projects"
+            href="#projects"
             whileHover={{ scale: 1.05, y: -3 }}
             whileTap={{ scale: 0.97 }}
             className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-black shadow-[0_10px_30px_-8px_rgba(255,255,255,0.4)]"

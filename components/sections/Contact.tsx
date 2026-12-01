@@ -6,13 +6,13 @@ import { motion, type Variants } from "framer-motion";
 import { FiMail, FiMapPin, FiArrowRight } from "react-icons/fi";
 import { FaGithub, FaLinkedinIn, FaYoutube, FaHeart, FaRegHeart } from "react-icons/fa6";
 
-const EMAIL = "hajra.khattak.dev@gmail.com";
+const EMAIL = "hajrakhattak45@gmail.com";
 const LOCATION = "Pakistan";
 
 const socials = [
-  { icon: FaGithub, href: "https://github.com/yourusername", label: "GitHub" },
-  { icon: FaLinkedinIn, href: "https://linkedin.com/in/yourusername", label: "LinkedIn" },
-  { icon: FaYoutube, href: "https://youtube.com/@yourusername", label: "YouTube" },
+  { icon: FaGithub, href: "https://github.com/Hajra-Khattak", label: "GitHub" },
+  { icon: FaLinkedinIn, href: "https://www.linkedin.com/in/hajrakhattak/", label: "LinkedIn" },
+  // { icon: FaYoutube, href: "https://youtube.com/@yourusername", label: "YouTube" },
   { icon: FiMail, href: `mailto:${EMAIL}`, label: "Email" },
 ];
 
