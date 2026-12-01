@@ -188,7 +188,7 @@ export default function Hero() {
         className="relative h-full w-full"
       >
         <Image
-          src="/images/hajra.webp"
+          src="/images/hajra5.webp"
           alt="Hajra Khattak"
           fill
           priority
