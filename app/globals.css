@@ -1,9 +1,59 @@
 @import "tailwindcss";
 
-@theme inline {
+/* Makes the dark: variant follow the "dark" class that next-themes puts on <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Brand colors (NOT inline, so light mode can change them below) */
+@theme {
   --color-brand: #2ee67f;
   --color-brand-light: #9dffc4;
   --color-brand-dark: #0f7a45;
+}
+
+/* Lets you write bg-background / text-foreground */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+/* ---------- DARK values (your original design) ---------- */
+:root {
+  --background: #030806;
+  --foreground: #ffffff;
+  --mono-icon: #ffffff;
+  --pill-bg: #ffffff;
+  --pill-fg: #000000;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+/* ---------- LIGHT values (default) ----------
+   The site was designed with white text and see-through white surfaces
+   (text-white, bg-white/5, border-white/10, text-zinc-300 ...).
+   In light mode we simply turn "white" into dark ink and the light greys
+   into dark greys, so every existing class flips automatically. */
+:root:not(.dark) {
+  color-scheme: light;
+
+  --background: #f3faf6;
+  --foreground: #0b1f16;
+  --mono-icon: #0b1f16;
+  --pill-bg: #0b1f16;
+  --pill-fg: #ffffff;
+
+  --color-white: #0b1f16;
+  --color-zinc-100: #0f241a;
+  --color-zinc-200: #183226;
+  --color-zinc-300: #2a4538;
+  --color-zinc-400: #496055;
+  --color-zinc-500: #6a7f74;
+
+  /* Darker greens so green text stays readable on a light background */
+  --color-brand: #0e9f55;
+  --color-brand-light: #1bb866;
+  --color-brand-dark: #14b36a;
 }
 
 html {
@@ -11,6 +61,7 @@ html {
 }
 
 body {
-  background: #030806;
-  color: #ffffff;
+  background: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.3s ease, color 0.3s ease;
 }

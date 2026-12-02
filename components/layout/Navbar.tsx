@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import ThemeToggle from "./ThemeToggle";
+
 import {
   FiHome, FiUser, FiCode, FiBriefcase, FiFolder,
   FiMessageSquare, FiMail, FiArrowRight, FiMenu, FiX,
@@ -77,6 +79,7 @@ export default function Navbar() {
 
         {/* Right side */}
         <div className="flex items-center gap-3">
+           <ThemeToggle />
           <motion.a
             href="#contact"
             whileHover={{ scale: 1.06, y: -2 }}
