@@ -23,18 +23,19 @@
   --mono-icon: #ffffff;
   --pill-bg: #ffffff;
   --pill-fg: #000000;
+  color-scheme: dark;
 }
 
 .dark {
   color-scheme: dark;
 }
 
-/* ---------- LIGHT values (default) ----------
+/* ---------- LIGHT values (when the "light" class is on <html>) ----------
    The site was designed with white text and see-through white surfaces
    (text-white, bg-white/5, border-white/10, text-zinc-300 ...).
    In light mode we simply turn "white" into dark ink and the light greys
    into dark greys, so every existing class flips automatically. */
-:root:not(.dark) {
+:root.light {
   color-scheme: light;
 
   --background: #f3faf6;
