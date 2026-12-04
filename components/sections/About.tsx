@@ -50,7 +50,7 @@ export default function About() {
   return (
     <section
       id="about"
-      className="relative overflow-hidden bg-[#030806] px-6 py-20"
+      className="relative overflow-hidden bg-background px-6 py-20"
     >
       {/* Background glows */}
       <div className="pointer-events-none absolute inset-0">
@@ -203,7 +203,7 @@ export default function About() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="rounded-3xl border border-white/10 bg-white/[0.04] p-6 shadow-[0_20px_60px_-20px_rgba(46,230,127,0.3)] backdrop-blur-xl"
+            className="rounded-3xl border border-brand/25 bg-[#ffffff]/70 p-6 shadow-[0_20px_60px_-20px_rgba(46,230,127,0.4)] backdrop-blur-xl dark:border-white/10 dark:bg-white/[0.04]"
           >
             <ul className="space-y-6">
               {stats.map(({ icon: Icon, value, suffix, label }) => (

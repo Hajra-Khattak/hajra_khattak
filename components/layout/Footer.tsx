@@ -37,7 +37,7 @@ function Waves() {
         <defs>
           <linearGradient id="waveFillBack" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stopColor="#0f7a45" stopOpacity="0.45" />
-            <stop offset="100%" stopColor="#030806" stopOpacity="0" />
+            <stop offset="100%" stopColor="#2ee67f" stopOpacity="0" />
           </linearGradient>
         </defs>
         <path d={`${WAVE} V120 H0 Z`} fill="url(#waveFillBack)" />
@@ -59,13 +59,12 @@ function Waves() {
         </defs>
         <path d={`${WAVE} V120 H0 Z`} fill="url(#waveFillFront)" />
         <path
-          d={WAVE}
-          fill="none"
-          stroke="#9dffc4"
-          strokeWidth="2"
-          vectorEffect="non-scaling-stroke"
-          style={{ filter: "drop-shadow(0 0 6px #2ee67f)" }}
-        />
+  d={WAVE}
+  fill="none"
+  strokeWidth="2"
+  vectorEffect="non-scaling-stroke"
+  style={{ stroke: "var(--color-brand-light)", filter: "drop-shadow(0 0 6px #2ee67f)" }}
+/>
       </motion.svg>
     </div>
   );
@@ -73,7 +72,7 @@ function Waves() {
 
 export default function Footer() {
   return (
-    <footer className="relative bg-[#030806]">
+    <footer className="relative bg-background">
       <Waves />
 
       <div className="border-t border-brand/20">
