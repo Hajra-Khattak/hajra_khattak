@@ -12,7 +12,7 @@ const socials = [
   { icon: FaLinkedinIn, href: "https://www.linkedin.com/in/hajrakhattak/", label: "LinkedIn" },
   // { icon: FaXTwitter, href: "https://x.com/yourusername", label: "X" },
   // { icon: FaYoutube, href: "https://youtube.com/@yourusername", label: "YouTube" },
-  { icon: FiMail, href: "mailto:hajrakhattak@gmail.com", label: "Email" },
+  { icon: FiMail, href: "mailto:hajrakhattak45@gmail.com", label: "Email" },
 ];
 
 const container: Variants = {

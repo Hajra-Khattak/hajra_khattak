@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { FaGithub, FaLinkedinIn, FaXTwitter, FaYoutube } from "react-icons/fa6";
+import { FaGithub, FaLinkedinIn,  } from "react-icons/fa6";
+import {  FiMail } from "react-icons/fi";
 
 const links = [
   { label: "Home", href: "/#home" },
@@ -13,10 +14,11 @@ const links = [
 ];
 
 const socials = [
-  { icon: FaGithub, href: "https://github.com/yourusername", label: "GitHub" },
-  { icon: FaLinkedinIn, href: "https://linkedin.com/in/yourusername", label: "LinkedIn" },
-  { icon: FaXTwitter, href: "https://x.com/yourusername", label: "X" },
-  { icon: FaYoutube, href: "https://youtube.com/@yourusername", label: "YouTube" },
+  { icon: FaGithub, href: "https://github.com/Hajra-Khattak", label: "GitHub" },
+  { icon: FaLinkedinIn, href: "https://www.linkedin.com/in/hajrakhattak/", label: "LinkedIn" },
+  // { icon: FaXTwitter, href: "https://x.com/yourusername", label: "X" },
+  // { icon: FaYoutube, href: "https://youtube.com/@yourusername", label: "YouTube" },
+  { icon: FiMail, href: "mailto:hajrakhattak45@gmail.com", label: "Email" },
 ];
 
 // One wave period is 1440 wide; two periods side by side so it can loop seamlessly
